@@ -1,0 +1,28 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: smart-ride-pooling
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/ridepooling
+      auto-index-creation: true
+    redis:
+      host: localhost
+      port: 6379
+
+redisson:
+  address: "redis://127.0.0.1:6379"
+
+logging:
+  level:
+    root: INFO
+    com.antigravity.ridepooling: DEBUG
+    org.springframework.data.mongodb.core.MongoTemplate: DEBUG
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
