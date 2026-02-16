@@ -1,6 +1,6 @@
 # Smart Airport Ride Pooling Backend
 
-## Overview
+## 1. Overview
 A scalable backend system designed to group airport passengers into shared cabs, optimizing routes and pricing while handling high concurrency (10k users, 100 req/s).
 
 ---
